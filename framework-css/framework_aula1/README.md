@@ -1,1 +1,1 @@
-# Calculadora Media de notas Usando bootstrap
+# Calculadora Media de notas usando bootstrap
